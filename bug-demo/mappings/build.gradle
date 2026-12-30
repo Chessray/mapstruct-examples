@@ -1,7 +1,7 @@
 dependencies {
   api project(":pojos")
-  compileOnly "org.mapstruct:mapstruct:1.6.3"
-  annotationProcessor "org.mapstruct:mapstruct-processor:1.6.3"
+  compileOnly "org.mapstruct:mapstruct:1.7.0"
+  annotationProcessor "org.mapstruct:mapstruct-processor:1.7.0"
 }
 
 compileJava {
